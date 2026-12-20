@@ -139,3 +139,23 @@ figcaption {
     transition: transform 0.5s ease-in;
     transform: translateX(-135px);
 }
+#right-drawer figure {
+    position: absolute;
+    top: 22px;
+    right: -24px;
+    border-right: 30px solid #3f2b0f;
+}
+#right-drawer figure:hover {
+    transition: transform 0.5s ease-in;
+    transform: translateX(135px);
+}
+#bottom-drawer article {
+    position: absolute;
+    bottom: -24px;
+    left: 65px;
+    border-bottom: 30px solid #3f2b0f;
+}
+#bottom-drawer article:hover {
+    transition: transform 0.5s ease-in;
+    transform: translateY(210px);
+}
